@@ -122,7 +122,7 @@ Make the reply bold, playful, teasing, and flirtatious — avoid polite or gener
 
 {extracted_text}
 
-Generate a bold, witty, flirty, teasing response the user can send next. Keep it punchy."""
+Give the user one bold, confident, flirty line to send next. Keep it short and punchy."""
 
         try:
             response = self.client.chat.completions.create(
