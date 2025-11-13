@@ -1,0 +1,79 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎨 SETUP REQUIRED: Add Your Chad Avatar Image
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️  IMPORTANT: The app will crash without an image in this folder!
+
+📁 Location:
+   chadaiFrontend/chadaiFrontend/Assets.xcassets/chadImg.imageset/
+
+✅ QUICK SETUP (Easiest):
+
+1. Find any square image (headshot, logo, photo)
+2. Name it: chadImg.png
+3. Place it in this folder
+4. Done! ✨
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📐 RECOMMENDED SPECIFICATIONS:
+
+Image Requirements:
+  • Format: PNG (with transparency) or JPG
+  • Size: 225x225 pixels minimum (for @3x retina)
+  • Content: Smiling bearded man (or your chosen avatar)
+  • Background: Any (will be cropped to circle)
+
+For Best Quality (Optional):
+  • chadImg.png      →  75x75 px   (@1x)
+  • chadImg@2x.png   →  150x150 px (@2x)
+  • chadImg@3x.png   →  225x225 px (@3x)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 HOW IT WILL APPEAR:
+
+Your image will be displayed as:
+  • 75pt diameter circle
+  • White border (3px)
+  • Positioned left of "ChadAI" text logo
+  • Centered vertically in upper portion of screen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 TEMPORARY WORKAROUND (if you don't have an image yet):
+
+Option 1: Use a placeholder from the internet
+  • Search "placeholder avatar 225x225"
+  • Download and rename to chadImg.png
+  • Place in this folder
+
+Option 2: Create a simple colored square
+  • Use any image editor
+  • Create 225x225 px solid color
+  • Save as chadImg.png
+
+Option 3: Revert to SF Symbol (edit code)
+  • Open HomeView.swift
+  • Line 40: Change Image("chadImg") back to:
+    Image(systemName: "person.circle.fill")
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 IMAGE IDEAS:
+
+For "Chad" persona, consider:
+  • Professional headshot with confident smile
+  • Casual photo with beard
+  • Cartoon/illustrated character
+  • Logo with "C" monogram
+  • Any image that represents your brand
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+After adding the image:
+  1. Clean build folder: Cmd + Shift + K
+  2. Rebuild: Cmd + B
+  3. Run: Cmd + R
+
+Your avatar should now appear! 🎉
