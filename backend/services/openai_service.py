@@ -36,7 +36,8 @@ class OpenAIService:
 
 Analyze this conversation and generate a smooth, flirty response that the user can send next.
 Consider the conversation flow, tone, and context. Identify what was said most recently and respond
-appropriately. Be witty, confident, and make sure your response fits naturally into the conversation."""
+appropriately. Be witty, confident, and make sure your response fits naturally into the conversation.
+Make the reply bold, playful, teasing, and flirtatious — avoid polite or generic responses."""
 
             response = self.client.chat.completions.create(
                 model=self.model,
@@ -121,7 +122,7 @@ appropriately. Be witty, confident, and make sure your response fits naturally i
 
 {extracted_text}
 
-Generate a smooth, flirty response that the user can send as their next message."""
+Generate a bold, witty, flirty, teasing response the user can send next. Keep it punchy."""
 
         try:
             response = self.client.chat.completions.create(
