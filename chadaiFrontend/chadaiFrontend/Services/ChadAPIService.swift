@@ -24,8 +24,8 @@ actor ChadAPIService {
     // MARK: - Initialization
 
     private init() {
-        // Use ngrok tunnel as specified by user
-        self.baseURL = "https://dbd184b87a2c.ngrok-free.app"
+        // Use Heroku production URL
+        self.baseURL = "https://chadai-backend-7019d7fb7d5b.herokuapp.com"
 
         let configuration = URLSessionConfiguration.default
         configuration.timeoutIntervalForRequest = 30
